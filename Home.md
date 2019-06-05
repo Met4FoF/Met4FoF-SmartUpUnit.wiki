@@ -11,7 +11,7 @@ http://www.openstm32.org/Downloading%2Bthe%2BSystem%2BWorkbench%2Bfor%2BSTM32%2B
 
 **4- set your static ip address in your network settings on your local machine**
 
-**5- open browser and enter below address:**
+**5- open your browser and enter below address:**
 http://192.168.0.10/index.html
 
 **5- training in:**
