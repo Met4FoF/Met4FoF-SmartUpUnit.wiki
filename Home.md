@@ -7,7 +7,7 @@ http://www.openstm32.org/HomePage
 http://www.openstm32.org/Downloading%2Bthe%2BSystem%2BWorkbench%2Bfor%2BSTM32%2Binstaller
 
 
-**3- Clone Met4FoF-SmartUpUnit in System Workbench for STM32 and firsly compile it and secondly debugit and lastly just run it.**
+**3- Clone Met4FoF-SmartUpUnit in System Workbench for STM32 and firsly compile it and secondly debug it and lastly just run it.**
 
 **4- Set your static ip address in your network settings on your local machine**
 
