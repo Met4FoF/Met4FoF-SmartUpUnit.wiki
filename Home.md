@@ -1,19 +1,19 @@
 **Welcome to the Met4FoF-SmartUpUnit wiki!**
 
-**1- create an account in:**
+**1- Create an account in:**
 http://www.openstm32.org/HomePage
 
-**2- install related software in:**
+**2- Install related software in:**
 http://www.openstm32.org/Downloading%2Bthe%2BSystem%2BWorkbench%2Bfor%2BSTM32%2Binstaller
 
 
 **3- Clone Met4FoF-SmartUpUnit in System Workbench for STM32 and firsly compile it and secondly debugit and lastly just run it.**
 
-**4- set your static ip address in your network settings on your local machine**
+**4- Set your static ip address in your network settings on your local machine**
 
-**5- open your browser and enter below address:**
+**5- Open your browser and enter below address:**
 http://192.168.0.10/index.html
 
-**5- training in:**
+**6- Training stm32 in:**
 https://www.st.com/content/st_com/en/support/learning/stm32-education/stm32-online-training/stm32f7-online-training.html
 
