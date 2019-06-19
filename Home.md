@@ -10,7 +10,7 @@ http://www.openstm32.org/Downloading%2Bthe%2BSystem%2BWorkbench%2Bfor%2BSTM32%2B
 **3- Clone Met4FoF-SmartUpUnit in System Workbench for STM32 and firsly compile it and secondly debug it and lastly just run it.**
 
 **4- Set your static ip address in your network settings on your local machine**
-ip in this example is : 192.168.0.1
+**ip in this example is : 192.168.0.1**
 
 **5- Open your browser and enter below address:**
 http://192.168.0.10/index.html
@@ -18,7 +18,7 @@ http://192.168.0.10/index.html
 **6- Training stm32 in:**
 https://www.st.com/content/st_com/en/support/learning/stm32-education/stm32-online-training/stm32f7-online-training.html
 
-##Next steps we will install some libraries in python:
+## Next steps we will install some libraries in python:
 **1- installing protobuf in anaconda: **
 conda install -c anaconda protobuf 
 
