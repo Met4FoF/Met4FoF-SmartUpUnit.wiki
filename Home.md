@@ -1,4 +1,4 @@
-**Welcome to the Met4FoF-SmartUpUnit wiki!**
+# **Welcome to the Met4FoF-SmartUpUnit wiki!**
 
 **1- Create an account in:**
 http://www.openstm32.org/HomePage
