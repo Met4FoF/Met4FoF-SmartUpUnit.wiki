@@ -35,3 +35,6 @@ https://github.com/FreeOpcUa/python-opcua/blob/master/examples/server-minimal.py
 
 **Note: change ip code to below ip:**
 server.set_endpoint("opc.tcp://192.168.0.1:48400")
+
+**Additional: there is a useful opcua-client application that shows data from python, you can download it on below link:**
+https://www.prosysopc.com/products/opc-ua-simulation-server/
