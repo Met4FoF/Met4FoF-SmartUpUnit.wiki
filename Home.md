@@ -25,7 +25,7 @@ conda install -c anaconda protobuf
 
 **2-A LGPL Python OPC-UA Python Client and Server library, written entirely in python, available at:** https://github.com/FreeOpcUa/python-opcua (install using pip install opcua)
 
-**3-A GUI client https://github.com/FreeOpcUa/opcua-client-gui (install using pip install freeopcua-client) and run opcu-client.exe for watching data streaming**
+**3-A GUI client https://github.com/FreeOpcUa/opcua-client-gui (install using pip install freeopcua-client) and run opcua-client.exe for watching data streaming**
 
 **4-run a code for getting data from sensors in python:**
 https://github.com/Met4FoF/Met4FoF-SmartUpUnit/blob/relativetime-devel/tools/protoBuff_UDP_encoder/proto_UDP_reader.py
