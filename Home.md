@@ -18,8 +18,8 @@ http://192.168.0.10/index.html
 **6- Training stm32 in:**
 https://www.st.com/content/st_com/en/support/learning/stm32-education/stm32-online-training/stm32f7-online-training.html
 
-***Next steps we will install some libraries in python:
-**1- installing protobuf in anaconda: 
+# Next steps we will install some libraries in python:
+## **1- installing protobuf in anaconda: 
 conda install -c anaconda protobuf 
 
 **2-A LGPL Python OPC-UA Python Client and Server library, written entirely in python, available at: https://github.com/FreeOpcUa/python-opcua (install using pip install opcua)
