@@ -18,13 +18,19 @@ http://192.168.0.10/index.html
 **6- Training stm32 in:**
 https://www.st.com/content/st_com/en/support/learning/stm32-education/stm32-online-training/stm32f7-online-training.html
 
-# Next steps we will install some libraries in python:
-## **1- installing protobuf in anaconda: 
+##Next steps we will install some libraries in python:
+**1- installing protobuf in anaconda: **
 conda install -c anaconda protobuf 
 
-**2-A LGPL Python OPC-UA Python Client and Server library, written entirely in python, available at: https://github.com/FreeOpcUa/python-opcua (install using pip install opcua)
+**2-A LGPL Python OPC-UA Python Client and Server library, written entirely in python, available at:** https://github.com/FreeOpcUa/python-opcua (install using pip install opcua)
 
-**3-A GUI client https://github.com/FreeOpcUa/opcua-client-gui (install using pip install freeopcua-client)
+**3-A GUI client https://github.com/FreeOpcUa/opcua-client-gui (install using pip install freeopcua-client) and run opcu-client.exe for watching data streaming**
 
-**4-run a code for getting data from sensors in python: 
+**4-run a code for getting data from sensors in python: **
 https://github.com/Met4FoF/Met4FoF-SmartUpUnit/blob/relativetime-devel/tools/protoBuff_UDP_encoder/proto_UDP_reader.py
+
+**5-Test ocpua-client is working with below code:**
+https://github.com/FreeOpcUa/python-opcua/blob/master/examples/server-minimal.py
+
+**Note: change ip code to below ip:**
+server.set_endpoint("opc.tcp://192.168.0.1:48400")
