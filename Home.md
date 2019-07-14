@@ -25,6 +25,9 @@ conda install -c anaconda protobuf
 
 **2-A LGPL Python OPC-UA Python Client and Server library, written entirely in python, available at:** https://github.com/FreeOpcUa/python-opcua (install using pip install opcua)
 
+**2-1- for anaconda enviroment opcua installation is:**
+https://anaconda.org/conda-forge/opcua
+
 **3-A GUI client https://github.com/FreeOpcUa/opcua-client-gui (install using pip install freeopcua-client) and run opcua-client.exe for watching data streaming**
 
 **4-run a code for getting data from sensors in python:**
