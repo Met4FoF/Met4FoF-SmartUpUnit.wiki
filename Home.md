@@ -44,9 +44,13 @@ server.set_endpoint("opc.tcp://192.168.0.1:48400")
 https://www.prosysopc.com/products/opc-ua-simulation-server/
 
 ## Running python code for streaming, receiving data and sending data to opcua-client:
-1- run file opua_test1.ipython.
+1- run file opcua_test1.ipython.
 
-2- open opcu-client application.
+2- open opcua-client application.
+
+Note: you can download a free opcua-client application in:
+
+https://www.prosysopc.com/products/opc-ua-client-pro-beta/
 
 3- enter address server that mention in python file for example: opc.tcp://192.168.0.1:7000 in address bar opcua-client application.
 
