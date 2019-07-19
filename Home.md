@@ -43,4 +43,12 @@ server.set_endpoint("opc.tcp://192.168.0.1:48400")
 **Additional: there is a useful opcua-client application that shows data from python, you can download it on below link:**
 https://www.prosysopc.com/products/opc-ua-simulation-server/
 
-## Running python code for streaming and getting data and sending data to opcua-client
+## Running python code for streaming and getting data and sending data to opcua-client:
+1- run file opua_test1.ipython
+2- open opcu-client application
+3- enter address server that mention in python file for example: opc.tcp://192.168.0.1:7000 in address bar opcua-client application
+
+Note: there is specific web address names 'uri' that has name space of data, in this name space mentions a web Address file that inside of that there is a XML file that has information model, structure and metadata of our data.
+there is helpful tutorial for explaining what is namespace file and how to create that in below address:
+
+https://opcua.rocks/custom-information-models/ 
