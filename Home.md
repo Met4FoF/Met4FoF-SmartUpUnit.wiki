@@ -43,4 +43,4 @@ server.set_endpoint("opc.tcp://192.168.0.1:48400")
 **Additional: there is a useful opcua-client application that shows data from python, you can download it on below link:**
 https://www.prosysopc.com/products/opc-ua-simulation-server/
 
-# # Running python code for streaming and getting data and sending data to opcua-client
+## Running python code for streaming and getting data and sending data to opcua-client
