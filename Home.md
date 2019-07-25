@@ -59,3 +59,9 @@ Note: there is specific web address names 'uri' that has name space of data, in 
 there is helpful tutorial for explaining what is namespace file and how to create that in below address:
 
 https://opcua.rocks/custom-information-models/ 
+
+## plotting stream data in python:
+1- install python libraries:
+streamz, holoviews, hvplot
+
+Note: you can see python plot codes in file OPCUA_test1.ipynb
