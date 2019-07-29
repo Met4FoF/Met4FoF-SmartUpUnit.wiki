@@ -62,6 +62,6 @@ https://opcua.rocks/custom-information-models/
 
 ## plotting stream data in python:
 1- install python libraries:
-streamz, holoviews, hvplot
+streamz, holoviews, hvplot, pyqtgraph
 
 Note: you can see python plot codes in file OPCUA_test1.ipynb
